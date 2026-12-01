@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" role="img" aria-label="Renklerin duygu anlatımı ve kontrast örneği">
+  <defs>
+    <linearGradient id="daySky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <linearGradient id="nightSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+    <clipPath id="leftClip"><rect x="14" y="14" width="376" height="310" rx="18"/></clipPath>
+    <clipPath id="rightClip"><rect x="410" y="14" width="376" height="310" rx="18"/></clipPath>
+  </defs>
+
+  <rect width="800" height="430" rx="22" fill="#ffffff"/>
+
+  <!-- SOL: Neşeli Sahne (Canlı Renkler) -->
+  <g clip-path="url(#leftClip)">
+    <rect x="14" y="14" width="376" height="310" fill="url(#daySky)"/>
+    <!-- Güneş -->
+    <circle cx="322" cy="84" r="36" fill="#fde047"/>
+    <circle cx="322" cy="84" r="46" fill="#fde047" opacity="0.28"/>
+    <!-- Bulutlar -->
+    <g fill="#ffffff" opacity="0.92">
+      <circle cx="96" cy="96" r="20"/><circle cx="118" cy="90" r="24"/><circle cx="142" cy="98" r="18"/>
+    </g>
+    <!-- Yeşil Çimen -->
+    <ellipse cx="202" cy="316" rx="240" ry="96" fill="#4ade80"/>
+    <ellipse cx="110" cy="330" rx="160" ry="70" fill="#22c55e"/>
+    <!-- Çiçekler -->
+    <circle cx="88" cy="276" r="8" fill="#f97316"/><circle cx="88" cy="276" r="3.5" fill="#fef08a"/>
+    <circle cx="315" cy="284" r="8" fill="#ec4899"/><circle cx="315" cy="284" r="3.5" fill="#fef08a"/>
+    <circle cx="268" cy="296" r="7" fill="#facc15"/><circle cx="268" cy="296" r="3" fill="#ffffff"/>
+    <!-- Mutlu Çocuk -->
+    <circle cx="202" cy="186" r="34" fill="#fed7aa"/>
+    <path d="M168 180 C168 144, 236 144, 236 180 Z" fill="#334155"/>
+    <circle cx="190" cy="184" r="4" fill="#1e293b"/>
+    <circle cx="214" cy="184" r="4" fill="#1e293b"/>
+    <path d="M190 198 Q202 212 214 198" fill="none" stroke="#1e293b" stroke-width="3.5" stroke-linecap="round"/>
+    <rect x="172" y="220" width="60" height="68" rx="20" fill="#f97316"/>
+    <!-- Başlık Şeridi -->
+    <rect x="30" y="28" width="218" height="36" rx="18" fill="#ffffff" opacity="0.94"/>
+    <text x="139" y="52" text-anchor="middle" font-family="'Baloo 2','Nunito','Segoe UI',sans-serif" font-size="16" font-weight="800" fill="#047857">Neşeli Sahne • Canlı</text>
+  </g>
+  <rect x="14" y="14" width="376" height="310" rx="18" fill="none" stroke="#a7f3d0" stroke-width="3"/>
+
+  <!-- SAĞ: Gizemli Sahne (Koyu Renkler) -->
+  <g clip-path="url(#rightClip)">
+    <rect x="410" y="14" width="376" height="310" fill="url(#nightSky)"/>
+    <!-- Yıldızlar -->
+    <g fill="#fef08a">
+      <circle cx="460" cy="96" r="3"/><circle cx="520" cy="70" r="2.5"/><circle cx="645" cy="64" r="3.5"/>
+      <circle cx="740" cy="112" r="2.5"/><circle cx="595" cy="118" r="2"/>
+    </g>
+    <!-- Ay -->
+    <circle cx="716" cy="78" r="28" fill="#fef08a"/>
+    <circle cx="728" cy="72" r="24" fill="#23205b"/>
+    <!-- Gece Tepeleri -->
+    <ellipse cx="598" cy="316" rx="240" ry="96" fill="#3730a3"/>
+    <ellipse cx="690" cy="330" rx="165" ry="70" fill="#1e1b4b"/>
+    <!-- Fenerli Çocuk -->
+    <circle cx="585" cy="188" r="34" fill="#fed7aa"/>
+    <path d="M551 182 C551 146, 619 146, 619 182 Z" fill="#1e293b"/>
+    <circle cx="573" cy="186" r="4" fill="#1e293b"/>
+    <circle cx="597" cy="186" r="4" fill="#1e293b"/>
+    <circle cx="585" cy="202" r="4.5" fill="#1e293b"/>
+    <rect x="555" y="222" width="60" height="68" rx="20" fill="#0ea5e9"/>
+    <!-- Parlayan Fener -->
+    <circle cx="654" cy="232" r="34" fill="#fde047" opacity="0.28"/>
+    <rect x="642" y="216" width="24" height="32" rx="6" fill="#fbbf24" stroke="#f59e0b" stroke-width="2"/>
+    <!-- Başlık Şeridi -->
+    <rect x="426" y="28" width="234" height="36" rx="18" fill="#1e1b4b" stroke="#a5b4fc" stroke-width="2"/>
+    <text x="543" y="52" text-anchor="middle" font-family="'Baloo 2','Nunito','Segoe UI',sans-serif" font-size="16" font-weight="800" fill="#fef08a">Gizemli Sahne • Koyu</text>
+  </g>
+  <rect x="410" y="14" width="376" height="310" rx="18" fill="none" stroke="#c7d2fe" stroke-width="3"/>
+
+  <!-- ALT KONTRAST BANDI -->
+  <rect x="14" y="340" width="376" height="76" rx="14" fill="#ecfdf5" stroke="#34d399" stroke-width="2"/>
+  <rect x="28" y="354" width="166" height="48" rx="10" fill="#1e293b"/>
+  <text x="111" y="384" text-anchor="middle" font-family="'Nunito','Segoe UI',sans-serif" font-size="16" font-weight="900" fill="#fef08a">Net Okunur ✓</text>
+  <text x="292" y="373" text-anchor="middle" font-family="'Nunito','Segoe UI',sans-serif" font-size="14" font-weight="800" fill="#065f46">Koyu Zemin +</text>
+  <text x="292" y="394" text-anchor="middle" font-family="'Nunito','Segoe UI',sans-serif" font-size="14" font-weight="800" fill="#065f46">Açık Yazı (Zıtlık)</text>
+
+  <rect x="410" y="340" width="376" height="76" rx="14" fill="#fef2f2" stroke="#f87171" stroke-width="2"/>
+  <rect x="424" y="354" width="166" height="48" rx="10" fill="#fef08a"/>
+  <text x="507" y="384" text-anchor="middle" font-family="'Nunito','Segoe UI',sans-serif" font-size="16" font-weight="900" fill="#ffffff">Zor Okunur ✗</text>
+  <text x="688" y="373" text-anchor="middle" font-family="'Nunito','Segoe UI',sans-serif" font-size="14" font-weight="800" fill="#991b1b">Açık Zemin +</text>
+  <text x="688" y="394" text-anchor="middle" font-family="'Nunito','Segoe UI',sans-serif" font-size="14" font-weight="800" fill="#991b1b">Açık Yazı (Zayıf)</text>
+</svg>

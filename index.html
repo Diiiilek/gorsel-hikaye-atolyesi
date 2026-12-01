@@ -1,0 +1,1353 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Görsel Hikâye Tasarlama: Hayal Et, Planla ve Oluştur! | 5. Sınıf BTY</title>
+  <meta name="description" content="5. sınıf Bilişim Teknolojileri ve Yazılım dersi için etkileşimli Görsel Hikâye Tasarlama eğitim web sitesi (BTY.5.2.2 ve BTY.5.2.3).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Üst Gezinme Çubuğu -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="#ust" class="brand">
+          <div class="brand-icon" aria-hidden="true">🎨</div>
+          <div class="brand-text">
+            <strong>Görsel Hikâye Atölyesi</strong>
+            <span>5. Sınıf Bilişim Teknolojileri ve Yazılım</span>
+          </div>
+        </a>
+
+        <div class="header-actions">
+          <div class="progress-pill" id="exploredBadge" title="Okuduğun bölüm sayısı">
+            <span>🌟</span>
+            <span id="exploredCount">0 / 9 Bölüm Keşfedildi</span>
+          </div>
+          <button type="button" class="btn btn-soft btn-sm" id="openOutcomesModal">
+            🎯 Kazanımlar (BTY.5.2.2 - 5.2.3)
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hızlı Bölüm Atlama Şeridi -->
+    <nav class="topic-ribbon" aria-label="Ders bölümleri">
+      <div class="container">
+        <div class="topic-ribbon-inner">
+          <a class="topic-pill" href="#nedir" data-section="nedir">1. Nedir?</a>
+          <a class="topic-pill" href="#bicimler" data-section="bicimler">2. Biçimler</a>
+          <a class="topic-pill" href="#hikaye-senaryo" data-section="hikaye-senaryo">3. Hikâye &amp; Senaryo</a>
+          <a class="topic-pill" href="#temel-unsurlar" data-section="temel-unsurlar">4. Temel Unsurlar</a>
+          <a class="topic-pill" href="#planlama" data-section="planlama">5. Giriş-Gelişme-Sonuç</a>
+          <a class="topic-pill" href="#dikkat-edilecekler" data-section="dikkat-edilecekler">6. Nelere Dikkat Etmeliyiz?</a>
+          <a class="topic-pill" href="#programlar" data-section="programlar">7. Programlar</a>
+          <a class="topic-pill" href="#gorsele-donusturme" data-section="gorsele-donusturme">8. Görsele Dönüştürme</a>
+          <a class="topic-pill" href="#rubrik" data-section="rubrik">9. Rubrik</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="ust">
+    <!-- Kahraman (Hero) Bölümü -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="hero-badge">📚 5. Sınıf Bilişim Teknolojileri ve Yazılım</div>
+            <h1><span class="highlight">Görsel Hikâye</span> Tasarlama: Hayal Et, Planla ve Oluştur!</h1>
+            <p class="hero-lead">
+              Hiç kendi çizgi romanını hazırlamak, hayalindeki bir karakteri çizmek veya bir olayı resimlerle
+              anlatmak istedin mi? Belki uzayda keşfe çıkan bir robot, kaybolan arkadaşını arayan bir kedi ya da
+              çevreyi korumaya çalışan bir grup çocuk hayal etmişsindir. Haydi bu fikirleri adım adım görsel bir
+              hikâyeye dönüştürelim!
+            </p>
+            <div class="hero-cta">
+              <a href="#nedir" class="btn btn-primary">Derse Başla</a>
+              <a href="#programlar" class="btn btn-coral">Tasarım Programları</a>
+              <a href="#rubrik" class="btn btn-outline">Değerlendirme Rubriği</a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-frame">
+              <img src="assets/hero-story.jpg" alt="Eskiz defteri ve dijital tabletle görsel hikâye tasarlayan 5. sınıf öğrencileri">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kazanımlar Özet Bandı -->
+    <section class="outcomes-banner" aria-labelledby="kazanimlar-baslik">
+      <div class="container">
+        <div class="outcomes-card">
+          <div class="outcomes-header">
+            <h2 id="kazanimlar-baslik">🎯 Bu Derste Neler Öğreneceğiz? (Kazanımlarımız)</h2>
+            <button type="button" class="btn btn-outline btn-sm" id="openOutcomesModal2">
+              Hangi Bölüm Hangi Kazanımı Karşılıyor?
+            </button>
+          </div>
+          <div class="outcomes-grid">
+            <div class="outcome-box">
+              <span class="outcome-code code-indigo">BTY.5.2.2</span>
+              <h3>Görsel için kurgu oluşturabilme</h3>
+              <ul class="outcome-list">
+                <li><strong>a)</strong> Görsel tasarlanacak gerçek hayat problemini belirler.</li>
+                <li><strong>b)</strong> Görsel hazırlama sürecinde kullanılacak hikâye/senaryo unsurlarını belirler.</li>
+                <li><strong>c)</strong> Belirlenen unsurları kapsayan hikâye/senaryo oluşturur.</li>
+                <li><strong>ç)</strong> Hikâyeyi/senaryoyu bütünlük/kullanışlılık açısından değerlendirir.</li>
+              </ul>
+            </div>
+            <div class="outcome-box">
+              <span class="outcome-code code-emerald">BTY.5.2.3</span>
+              <h3>Görsel dosyası geliştirebilme</h3>
+              <ul class="outcome-list">
+                <li><strong>a)</strong> Tasarlanan hikâye/senaryo unsurlarına uygun bir görsel oluşturur.</li>
+                <li><strong>b)</strong> Oluşturulan görseli belirlenen ölçütler açısından değerlendirir.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BÖLÜM 1: GÖRSEL HİKAYE NEDİR?
+         ========================================================= -->
+    <section class="lesson-section" id="nedir">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-meta">
+            <span class="step-badge">Bölüm 1</span>
+            <span class="kazanim-tag">🎯 BTY.5.2.2.a</span>
+          </div>
+          <h2>1. Görsel Hikaye Nedir?</h2>
+          <p class="section-intro">
+            Bir olayın, düşüncenin veya mesajın <strong>resim, çizim, karakter ve diğer görsel unsurlarla</strong>
+            anlatılmasına <strong>görsel hikâye</strong> denir.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>🖼️ Görsel Hikâyede Neler Önemlidir?</h3>
+            <p>
+              Görsel hikâyelerde yalnızca çizimler değil, <strong>olayların sırası</strong> ve
+              <strong>karakterlerin davranışları</strong> da çok önemlidir. Örneğin bir çizgi romanda
+              karakterlerin neler yaptığı, nerede bulunduğu ve karşılaştıkları sorunlar görsellerle anlatılır.
+            </p>
+            <ul>
+              <li><strong>Olayları sırayla anlatır:</strong> İzleyici kareleri takip ederek hikâyeyi kolayca anlar.</li>
+              <li><strong>Karakter ve duyguyu gösterir:</strong> Yüz ifadeleri ve hareketler sözlerden daha hızlı mesaj verir.</li>
+              <li><strong>Gerçek hayat problemlerine çözüm arar:</strong> Çevre koruma, arkadaşlık veya yardımlaşma gibi konuları etkileyici hâle getirir.</li>
+            </ul>
+            <div class="tip-callout">
+              <span class="icon">💡</span>
+              <div>
+                <strong>Unutma!</strong> Güzel bir görsel hazırlamak için yalnızca iyi çizim yapmak yeterli değildir.
+                <strong>Ne anlatmak istediğini bilmek ve düşüncelerini planlamak da önemlidir.</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Etkileşimli Karşılaştırma -->
+          <div class="compare-box">
+            <h3>🔍 Farkı Kendin Gör: Robo ve Sarman</h3>
+            <p style="margin-bottom: 14px; color: var(--text-muted); font-size: 0.95rem;">
+              Aynı hikâyenin sadece yazı ve görsel hikâye hâlini karşılaştırmak için butonlara tıkla:
+            </p>
+            <div class="compare-tabs" role="tablist">
+              <button type="button" class="tab-btn active" data-compare="visual" role="tab" aria-selected="true">🎨 Görsel Hikâye Hâli</button>
+              <button type="button" class="tab-btn" data-compare="text" role="tab" aria-selected="false">📄 Sadece Yazı Hâli</button>
+            </div>
+
+            <div class="compare-stage" id="compareStage">
+              <div class="visual-comic-demo" id="compareVisual">
+                <div class="mini-panel">
+                  <span class="panel-num">1</span>
+                  <div class="panel-art">🤖🐱☀️</div>
+                  <div class="speech-bubble">"Merhaba Sarman! Hadi oyun oynayalım!"</div>
+                </div>
+                <div class="mini-panel">
+                  <span class="panel-num">2</span>
+                  <div class="panel-art">🤖🔍🦋</div>
+                  <div class="speech-bubble">"Eyvah! Sarman nereye kayboldu?"</div>
+                </div>
+                <div class="mini-panel">
+                  <span class="panel-num">3</span>
+                  <div class="panel-art">🌳🐱🤖💚</div>
+                  <div class="speech-bubble">"İşte buradasın! Ağacın altında uyuyormuşsun!"</div>
+                </div>
+              </div>
+
+              <div class="plain-text-demo" id="compareText" hidden>
+                <p>
+                  "Robo ve Sarman güneşli bir öğleden sonra okul bahçesinde oyun oynuyordu. Robo bir
+                  kelebeği incelerken Sarman’ın ortadan kaybolduğunu fark etti ve bahçede onu aramaya başladı.
+                  İzleri takip eden Robo, sonunda Sarman’ı büyük ağacın altında uyurken buldu ve iki arkadaş
+                  mutlu bir şekilde sınıflarına döndü."
+                </p>
+                <p style="margin-bottom:0; font-weight:800; color: var(--primary-dark);">
+                  🤔 Gördün mü? Görsel hikâye hâlinde olayın akışı ve duygular bir bakışta anlaşılıyor!
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- BÖLÜM 1 SÖZ HAKKI ETKİNLİĞİ -->
+        <div class="activity-box" id="act1Box">
+          <div class="activity-top">
+            <span class="activity-badge">✋ Söz Hakkı Etkinliği • Bölüm 1</span>
+            <button type="button" class="btn btn-soft btn-sm" id="act1ResetBtn">🔄 Yeniden Dene</button>
+          </div>
+          <h3 class="activity-title">Görsel Hikâye mi, Değil mi?</h3>
+          <p class="activity-sub">Sınıftan 3 öğrenci seçelim! Her öğrenci bir kartı okuyup doğru seçeneğe dokunsun:</p>
+
+          <div class="activity-card-grid" id="act1Grid">
+            <div class="tf-card" data-correct="yes" data-explain="Doğru! Resimler ve kısa konuşmalarla su tasarrufu anlatılıyor.">
+              <p>1️⃣ Okul koridoruna asılmış 3 karelik su tasarrufu çizgi romanı</p>
+              <div class="tf-actions">
+                <button type="button" class="tf-btn" data-choice="yes">✅ Görsel Hikâye</button>
+                <button type="button" class="tf-btn" data-choice="no">❌ Değil</button>
+              </div>
+              <div class="tf-note" aria-live="polite"></div>
+            </div>
+
+            <div class="tf-card" data-correct="no" data-explain="Aferin! Hiç resim ve görsel unsur olmadığı için bu sadece düz yazıdır.">
+              <p>2️⃣ Hiç resim veya şekil olmadan 2 sayfa düz yazılmış kurallar listesi</p>
+              <div class="tf-actions">
+                <button type="button" class="tf-btn" data-choice="yes">✅ Görsel Hikâye</button>
+                <button type="button" class="tf-btn" data-choice="no">❌ Değil</button>
+              </div>
+              <div class="tf-note" aria-live="polite"></div>
+            </div>
+
+            <div class="tf-card" data-correct="yes" data-explain="Süper! Güçlü çizim ve kısa sloganla mesaj veren afişler de bir görsel hikâyedir.">
+              <p>3️⃣ Çevreyi korumayı anlatan renkli çizimli ve sloganlı geri dönüşüm afişi</p>
+              <div class="tf-actions">
+                <button type="button" class="tf-btn" data-choice="yes">✅ Görsel Hikâye</button>
+                <button type="button" class="tf-btn" data-choice="no">❌ Değil</button>
+              </div>
+              <div class="tf-note" aria-live="polite"></div>
+            </div>
+          </div>
+
+          <div class="class-talk-prompt">
+            💬 Sınıfa Kısa Soru: Okulda veya sokakta her gün gördüğün bir görsel hikâyeye örnek verir misin?
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BÖLÜM 2: GÖRSEL HİKAYELER HANGİ BİÇİMLERDE HAZIRLANIR?
+         ========================================================= -->
+    <section class="lesson-section alt-soft" id="bicimler">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-meta">
+            <span class="step-badge">Bölüm 2</span>
+            <span class="kazanim-tag">🎯 BTY.5.2.2.b</span>
+          </div>
+          <h2>2. Görsel Hikayeler Hangi Biçimlerde Hazırlanır?</h2>
+          <p class="section-intro">
+            Anlatmak istediğin konuya ve paylaşmak istediğin mesaja göre görsel hikâyeni farklı biçimlerde
+            hazırlayabilirsin. İşte en çok kullanılan <strong>5 görsel hikâye biçimi</strong>:
+          </p>
+        </div>
+
+        <div class="studio-banner">
+          <img src="assets/formats-studio.jpg" alt="Çizgi roman, afiş, resimli hikâye kitabı ve dijital tablet çizimlerinin bulunduğu tasarım masası">
+        </div>
+
+        <div class="grid-3">
+          <article class="card card-interactive format-card">
+            <div class="format-icon bg-indigo-soft">💬</div>
+            <h3>Çizgi Romanlar</h3>
+            <p>
+              Karakterlerin konuşmalarının <em>"Merhaba!", "Hadi başlayalım!"</em> gibi konuşma balonlarıyla
+              aktarıldığı, kare kare ilerleyen eğlenceli görsel hikâyelerdir.
+            </p>
+            <div class="format-use">✨ Diyaloglu olayları ve karakter etkileşimlerini anlatmak için idealdir.</div>
+          </article>
+
+          <article class="card card-interactive format-card">
+            <div class="format-icon bg-amber-soft">📖</div>
+            <h3>Resimli Hikâyeler</h3>
+            <p>
+              Olayların her sahnede büyük çizimler ve kısa anlatım cümleleriyle sunulduğu, okurken hayal
+              dünyamızı canlandıran hikâyelerdir.
+            </p>
+            <div class="format-use">✨ Macerayı sahne sahne veya sayfa sayfa anlatırken tercih edilir.</div>
+          </article>
+
+          <article class="card card-interactive format-card">
+            <div class="format-icon bg-emerald-soft">♻️</div>
+            <h3>Bilgilendirici Afişler</h3>
+            <p>
+              Örneğin bir <strong>Geri Dönüşüm</strong> afişi gibi; tek bir güçlü görsel, uyumlu renkler ve
+              kısa bir sloganla önemli bir mesajı anında ulaştıran tasarımlardır.
+            </p>
+            <div class="format-use">✨ Gerçek hayat problemlerinde farkındalık oluşturmak için harikadır.</div>
+          </article>
+
+          <article class="card card-interactive format-card">
+            <div class="format-icon bg-coral-soft">🖌️</div>
+            <h3>Dijital Çizimler</h3>
+            <p>
+              Bilgisayar veya tablet üzerindeki çizim programlarıyla oluşturulan; özgün karakterleri, mekânları
+              ve duyguları yansıtan tekil ya da seri görsellerdir.
+            </p>
+            <div class="format-use">✨ Kendi karakterini ve hayal dünyanı özgürce çizmek istediğinde kullanılır.</div>
+          </article>
+
+          <article class="card card-interactive format-card">
+            <div class="format-icon bg-purple-soft">🎞️</div>
+            <h3>Hikâye Panoları (Storyboard)</h3>
+            <p>
+              1, 2, 3, 4 şeklinde numaralandırılmış karelerden oluşur. Olayların sırasını ve her sahnede
+              nelerin yer alacağını önceden planlamak için hazırlanır.
+            </p>
+            <div class="format-use">✨ Dijital çizime veya animasyona geçmeden önce taslak plan yaparken kullanılır.</div>
+          </article>
+
+          <article class="card" style="background: var(--primary-soft); border-color: var(--primary-border); display:flex; flex-direction:column; justify-content:center;">
+            <h3>Hangi Biçimi Seçmeliyim?</h3>
+            <p style="margin-bottom: 0;">
+              Eğer karakterlerin konuşmalarını göstermek istiyorsan <strong>çizgi roman</strong>, tek bakışta
+              uyarı veya mesaj vermek istiyorsan <strong>bilgilendirici afiş</strong>, olayları adım adım
+              planlamak istiyorsan <strong>hikâye panosu</strong> seçebilirsin.
+            </p>
+          </article>
+        </div>
+
+        <!-- BÖLÜM 2 SÖZ HAKKI ETKİNLİĞİ -->
+        <div class="activity-box" id="act2Box">
+          <div class="activity-top">
+            <span class="activity-badge">✋ Söz Hakkı Etkinliği • Bölüm 2</span>
+            <span class="progress-pill" id="act2Progress">Soru 1 / 3</span>
+          </div>
+          <h3 class="activity-title">Hangi Görsel Hikâye Biçimini Seçelim?</h3>
+          <p class="activity-sub">Tahtaya gelen öğrenci durumu okusun ve en uygun biçime dokunsun:</p>
+          <div class="quiz-prompt" id="act2Prompt">Yükleniyor...</div>
+          <div class="quiz-options" id="act2Options">
+            <button type="button" class="quiz-opt" data-answer="Çizgi Roman">💬 Çizgi Roman</button>
+            <button type="button" class="quiz-opt" data-answer="Bilgilendirici Afiş">♻️ Bilgilendirici Afiş</button>
+            <button type="button" class="quiz-opt" data-answer="Hikâye Panosu">🎞️ Hikâye Panosu (Storyboard)</button>
+            <button type="button" class="quiz-opt" data-answer="Resimli Hikâye">📖 Resimli Hikâye</button>
+          </div>
+          <div class="quiz-feedback" id="act2Feedback" aria-live="polite"></div>
+          <div style="margin-top: 14px;">
+            <button type="button" class="btn btn-primary btn-sm" id="act2NextBtn" hidden>Sonraki Öğrenci İçin Soru ➡️</button>
+            <button type="button" class="btn btn-soft btn-sm" id="act2RestartBtn" hidden>🔄 Yeniden Başlat</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BÖLÜM 3: GÖRSEL TASARIMDA HİKAYE VE SENARYO
+         ========================================================= -->
+    <section class="lesson-section" id="hikaye-senaryo">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-meta">
+            <span class="step-badge">Bölüm 3</span>
+            <span class="kazanim-tag">🎯 BTY.5.2.2.a</span>
+            <span class="kazanim-tag">🎯 BTY.5.2.2.c</span>
+          </div>
+          <h2>3. Görsel Tasarımda Hikaye ve Senaryo</h2>
+          <p class="section-intro">
+            Bir görsel tasarlamaya başlamadan önce ne anlatacağımızı belirlememiz gerekir. Hemen çizime
+            başlamak yerine önce <strong>hikâyemizi</strong> ve <strong>senaryomuzu</strong> oluşturmak işimizi
+            çok kolaylaştırır!
+          </p>
+        </div>
+
+        <div class="grid-2" style="margin-bottom: 24px;">
+          <div class="card" style="border-top: 4px solid var(--primary);">
+            <h3>Hikâye Nedir?</h3>
+            <p>
+              <strong>Hikâye</strong>, yaşanan veya hayal edilen olayların anlatımıdır.
+              Görsel tasarlanacak bir gerçek hayat problemini ya da hayal ettiğimiz bir macerayı genel hatlarıyla
+              ortaya koyar.
+            </p>
+            <p style="margin:0; padding:12px 14px; background:var(--primary-soft); border-radius:10px; font-weight:700; color:var(--text-main);">
+              Örnek: Bir robot olan Robo’nun, okul bahçesinde kaybolan kedisi Sarman’ı izleri takip ederek bulması.
+            </p>
+          </div>
+
+          <div class="card" style="border-top: 4px solid var(--accent);">
+            <h3>Senaryo Nedir?</h3>
+            <p>
+              <strong>Senaryo</strong> ise hikâyedeki olayların, karakterlerin, sahnelerin ve gerektiğinde
+              konuşmaların adım adım <strong>planlanmış hâlidir</strong>.
+            </p>
+            <p style="margin:0; padding:12px 14px; background:var(--accent-soft); border-radius:10px; font-weight:700; color:var(--text-main);">
+              Örnek: "1. Sahne: Okul bahçesinde güneşli bir gün. Robo ve Sarman top oynuyor. Balon: 'Hadi oynayalım!'"
+            </p>
+          </div>
+        </div>
+
+        <!-- Etkileşimli Örnek Senaryo Seçici -->
+        <div class="card">
+          <h3>Hikâye Konusunu Seç, Senaryosunu İncele</h3>
+          <p style="color: var(--text-muted); margin-bottom: 16px;">
+            Aşağıdaki konulardan birine tıkla; belirlenen problem veya maceranın sahne sahne nasıl senaryoya
+            dönüştüğünü incele:
+          </p>
+
+          <div class="problem-selector" id="problemSelector">
+            <button type="button" class="problem-chip active" data-problem="sosyal">🤝 Sosyal Farkındalık</button>
+            <button type="button" class="problem-chip" data-problem="cevre">🌱 Çevre Bilinci</button>
+            <button type="button" class="problem-chip" data-problem="guvenlik">🛡️ Dijital Güvenlik</button>
+            <button type="button" class="problem-chip" data-problem="saglik">🍎 Sağlıklı Yaşam</button>
+            <button type="button" class="problem-chip" data-problem="tuketim">🛒 Tüketim Kültürü</button>
+            <button type="button" class="problem-chip" data-problem="siber">💬 Dijital Bağımlılık ve Siber Zorbalıkla Mücadele</button>
+            <button type="button" class="problem-chip" data-problem="kultur">🏛️ Kültürel Miras</button>
+          </div>
+
+          <div id="problemSummary" style="margin-bottom: 16px; padding: 12px 16px; border-radius: 10px; background: var(--primary-soft); border: 1px solid var(--primary-border); font-weight: 700; color: var(--text-main);">
+            <!-- JS ile doldurulur -->
+          </div>
+
+          <div style="overflow-x: auto;">
+            <table class="scenario-table">
+              <thead>
+                <tr>
+                  <th style="width: 15%;">Sahne</th>
+                  <th style="width: 21%;">Örnek Görsel</th>
+                  <th style="width: 36%;">Görselde Ne Görünecek? (Çizim / Ortam)</th>
+                  <th style="width: 28%;">Konuşma Balonu / Kısa Yazı</th>
+                </tr>
+              </thead>
+              <tbody id="scenarioTableBody">
+                <!-- JS ile doldurulur -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- BÖLÜM 3 SÖZ HAKKI ETKİNLİĞİ -->
+        <div class="activity-box" id="act3Box">
+          <div class="activity-top">
+            <span class="activity-badge">✋ Söz Hakkı Etkinliği • Bölüm 3</span>
+            <button type="button" class="btn btn-soft btn-sm" id="act3ResetBtn">🔄 Yeniden Dene</button>
+          </div>
+          <h3 class="activity-title">Bu Cümle Hikâye mi, Senaryo mu?</h3>
+          <p class="activity-sub">Her kutu için bir öğrenciye söz hakkı verelim: Genel olay anlatımıysa <strong>Hikâye</strong>, sahne ve balon planıysa <strong>Senaryo</strong> seçelim!</p>
+
+          <div class="activity-card-grid" id="act3Grid">
+            <div class="tf-card" data-correct="senaryo" data-explain="Harika! Kare numarası, ortam ve konuşma balonu planlandığı için bu bir Senaryodur.">
+              <p>1️⃣ "1. Kare: Okul bahçesinde güneşli bir gün. Ela üzgün bakar. Balon: 'Rampanın önü kapanmış!'"</p>
+              <div class="tf-actions">
+                <button type="button" class="tf-btn" data-choice="hikaye">📘 Hikâye</button>
+                <button type="button" class="tf-btn" data-choice="senaryo">🎬 Senaryo</button>
+              </div>
+              <div class="tf-note" aria-live="polite"></div>
+            </div>
+
+            <div class="tf-card" data-correct="hikaye" data-explain="Doğru! Burada sahne detayı yok, olayın genel özeti anlatıldığı için bu bir Hikâyedir.">
+              <p>2️⃣ "Kerem zayıf şifre kullandığını fark eder ve öğretmeninden yardım alarak güçlü bir şifre oluşturur."</p>
+              <div class="tf-actions">
+                <button type="button" class="tf-btn" data-choice="hikaye">📘 Hikâye</button>
+                <button type="button" class="tf-btn" data-choice="senaryo">🎬 Senaryo</button>
+              </div>
+              <div class="tf-note" aria-live="polite"></div>
+            </div>
+
+            <div class="tf-card" data-correct="senaryo" data-explain="Tebrikler! Sahnede görünecek nesneler ve karakterin sözü tek tek yazıldığı için Senaryodur.">
+              <p>3️⃣ "2. Kare: Efe kırıcı mesajı engeller, ekranda kırmızı engel işareti görünür. Balon: 'Büyüklerime söyleyeceğim!'"</p>
+              <div class="tf-actions">
+                <button type="button" class="tf-btn" data-choice="hikaye">📘 Hikâye</button>
+                <button type="button" class="tf-btn" data-choice="senaryo">🎬 Senaryo</button>
+              </div>
+              <div class="tf-note" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BÖLÜM 4: HİKAYENİN TEMEL UNSURLARI
+         ========================================================= -->
+    <section class="lesson-section alt-amber" id="temel-unsurlar">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-meta">
+            <span class="step-badge">Bölüm 4</span>
+            <span class="kazanim-tag">🎯 BTY.5.2.2.b</span>
+          </div>
+          <h2>4. Hikayenin Temel Unsurları</h2>
+          <p class="section-intro">
+            Çizime başlamadan önce aşağıdaki <strong>6 temel soruya</strong> cevap verdiğimizde hikâyemizin
+            sağlam temelini oluşturmuş oluruz. Gel, <strong>Robo ve Sarman</strong> örneği üzerinden inceleyelim!
+          </p>
+        </div>
+
+        <div class="elements-grid">
+          <div class="element-card">
+            <div class="element-img-wrap">
+              <img src="assets/elements/karakter.jpg" alt="Karakter örneği: Robo ve Sarman">
+            </div>
+            <span class="element-q">KİMLER VAR?</span>
+            <h3>Karakter</h3>
+            <p>Hikâyede yer alan ve olayları yaşayan kahramanlarımız.</p>
+            <div class="element-example">Örnek: Robo ve Sarman</div>
+          </div>
+
+          <div class="element-card">
+            <div class="element-img-wrap">
+              <img src="assets/elements/mekan.jpg" alt="Yer (Mekân) örneği: Okul bahçesi">
+            </div>
+            <span class="element-q">OLAY NEREDE GEÇİYOR?</span>
+            <h3>Yer (Mekân)</h3>
+            <p>Hikâyenin geçtiği çevre, ortam veya sahne.</p>
+            <div class="element-example">Örnek: Okul bahçesinde</div>
+          </div>
+
+          <div class="element-card">
+            <div class="element-img-wrap">
+              <img src="assets/elements/zaman.jpg" alt="Zaman örneği: Güneşli bir öğleden sonra">
+            </div>
+            <span class="element-q">OLAY NE ZAMAN YAŞANIYOR?</span>
+            <h3>Zaman</h3>
+            <p>Olayın gerçekleştiği gün, mevsim veya saat dilimi.</p>
+            <div class="element-example">Örnek: Bir öğleden sonra</div>
+          </div>
+
+          <div class="element-card">
+            <div class="element-img-wrap">
+              <img src="assets/elements/olay.jpg" alt="Olay örneği: Sarman kayboluyor">
+            </div>
+            <span class="element-q">NE YAŞANIYOR?</span>
+            <h3>Olay</h3>
+            <p>Hikâyeyi hareketlendiren ve merak uyandıran gelişme.</p>
+            <div class="element-example">Örnek: Sarman kayboluyor</div>
+          </div>
+
+          <div class="element-card">
+            <div class="element-img-wrap">
+              <img src="assets/elements/sorun.jpg" alt="Sorun örneği: Robo Sarman'ı bulamıyor">
+            </div>
+            <span class="element-q">HANGİ PROBLEM ORTAYA ÇIKIYOR?</span>
+            <h3>Sorun</h3>
+            <p>Karakterin karşılaştığı ve çözmesi gereken problem.</p>
+            <div class="element-example">Örnek: Robo, Sarman’ı bulamıyor</div>
+          </div>
+
+          <div class="element-card">
+            <div class="element-img-wrap">
+              <img src="assets/elements/cozum.jpg" alt="Çözüm örneği: Robo Sarman'ı ağacın altında buluyor">
+            </div>
+            <span class="element-q">SORUN NASIL ÇÖZÜLÜYOR?</span>
+            <h3>Çözüm</h3>
+            <p>Problemin aşılması ve hikâyenin sonuca bağlanması.</p>
+            <div class="element-example">Örnek: Robo izleri takip ederek Sarman’ı buluyor</div>
+          </div>
+        </div>
+
+        <!-- Etkileşimli Mini Oyun: Hikaye Unsurunu Bul! -->
+        <div class="activity-box">
+          <div class="activity-top">
+            <span class="activity-badge">✋ Söz Hakkı Etkinliği • Bölüm 4</span>
+            <span class="progress-pill" id="quizScorePill">Puan: 0 / 6</span>
+          </div>
+          <h3 class="activity-title">🎮 Bu İpucu Hangi Hikâye Unsurudur?</h3>
+          <p class="activity-sub">
+            Her soru için sınıftan farklı bir öğrenciye söz hakkı verelim; cümleyi okuyup doğru temel unsuru seçsin!
+          </p>
+          <div class="quiz-prompt" id="quizPrompt">Yükleniyor...</div>
+          <div class="quiz-options" id="quizOptions">
+            <button type="button" class="quiz-opt" data-answer="Karakter">🤖 Karakter</button>
+            <button type="button" class="quiz-opt" data-answer="Yer (Mekân)">🏫 Yer (Mekân)</button>
+            <button type="button" class="quiz-opt" data-answer="Zaman">⏰ Zaman</button>
+            <button type="button" class="quiz-opt" data-answer="Olay">⚡ Olay</button>
+            <button type="button" class="quiz-opt" data-answer="Sorun">❓ Sorun</button>
+            <button type="button" class="quiz-opt" data-answer="Çözüm">💡 Çözüm</button>
+          </div>
+          <div class="quiz-feedback" id="quizFeedback" aria-live="polite"></div>
+          <div style="margin-top: 14px;">
+            <button type="button" class="btn btn-primary btn-sm" id="quizNextBtn" hidden>Sonraki Soru ➡️</button>
+            <button type="button" class="btn btn-soft btn-sm" id="quizRestartBtn" hidden>🔄 Tekrar Oyna</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BÖLÜM 5: HİKAYENİN GİRİŞ-GELİŞME-SONUÇ OLARAK PLANLANMASI
+         ========================================================= -->
+    <section class="lesson-section" id="planlama">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-meta">
+            <span class="step-badge">Bölüm 5</span>
+            <span class="kazanim-tag">🎯 BTY.5.2.2.c</span>
+            <span class="kazanim-tag">🎯 BTY.5.2.2.ç</span>
+          </div>
+          <h2>5. Hikayenin Giriş-Gelişme-Sonuç Olarak Planlanması Nasıl Yapılır?</h2>
+          <p class="section-intro">
+            İyi bir hikâyede olaylar belirli bir sıra içinde ilerler. Bu nedenle hikâyemizi
+            <strong>Giriş, Gelişme ve Sonuç</strong> olmak üzere üç bölümde planlayabiliriz.
+          </p>
+        </div>
+
+        <!-- Robo & Sarman 3 Bölüm Kartları -->
+        <div class="story-steps-grid">
+          <article class="story-step-card giris">
+            <h3>1️⃣ Giriş: Hikâye başlıyor</h3>
+            <p>Karakterler ve olayın geçtiği yer tanıtılır.</p>
+            <div class="story-example-quote">
+              🤖 <strong>Örnek:</strong> Robo ve Sarman, güneşli bir günde okul bahçesinde oyun oynuyordu.
+            </div>
+          </article>
+
+          <article class="story-step-card gelisme">
+            <h3>2️⃣ Gelişme: Bir sorun ortaya çıkıyor</h3>
+            <p>Karakterler bir olay veya problemle karşılaşır.</p>
+            <div class="story-example-quote">
+              🔍 <strong>Örnek:</strong> Robo, bir kelebeği incelerken Sarman’ın ortadan kaybolduğunu fark etti. Bahçede onu aramaya başladı.
+            </div>
+          </article>
+
+          <article class="story-step-card sonuc">
+            <h3>3️⃣ Sonuç: Sorun çözülüyor</h3>
+            <p>Olaylar tamamlanır ve hikâye bir sonuca bağlanır.</p>
+            <div class="story-example-quote">
+              🌳 <strong>Örnek:</strong> Robo, Sarman’ı büyük ağacın altında uyurken buldu. İki arkadaş mutlu bir şekilde sınıflarına döndü.
+            </div>
+          </article>
+        </div>
+
+        <!-- 3 Karelik Örnek Görsel (Çevreyi Koruyan Çocuklar) -->
+        <div class="story-illustration-card">
+          <img src="assets/story-3step.jpg" alt="Çevreyi Koruyan Çocuklar: Giriş, Gelişme ve Sonuç aşamalarını gösteren 3 karelik görsel hikâye">
+          <div class="three-step-captions">
+            <div class="step-caption giris">
+              <h3>1. Kare — Giriş</h3>
+              <p><strong>Çevreyi Koruyan Çocuklar</strong> örneği: Kahramanımız okul parkında yerde plastik şişeler ve kâğıtlar olduğunu görür.</p>
+            </div>
+            <div class="step-caption gelisme">
+              <h3>2. Kare — Gelişme</h3>
+              <p>Sorunu çözmek için arkadaşlarıyla iş birliği yapar; atıkları doğru geri dönüşüm kutularına ayırırlar.</p>
+            </div>
+            <div class="step-caption sonuc">
+              <h3>3. Kare — Sonuç</h3>
+              <p>Park tertemiz olur, çiçekler ve kelebeklerle dolar; üç arkadaş başarılarını sevinçle kutlar!</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- BÖLÜM 5 SÖZ HAKKI ETKİNLİĞİ -->
+        <div class="activity-box" id="act5Box">
+          <div class="activity-top">
+            <span class="activity-badge">✋ Söz Hakkı Etkinliği • Bölüm 5</span>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button type="button" class="btn btn-soft btn-sm" id="act5SwitchBtn">🔀 Başka Hikâye Getir</button>
+              <button type="button" class="btn btn-outline btn-sm" id="act5ResetBtn">🔄 Sıfırla</button>
+            </div>
+          </div>
+          <h3 class="activity-title">Karışık Hikâyeyi Sıraya Diz! (1. Giriş → 2. Gelişme → 3. Sonuç)</h3>
+          <p class="activity-sub" id="act5Instruction">
+            Tahtaya gelen öğrenci kartları doğru sırayla seçsin: Önce <strong>1. Giriş</strong>, sonra <strong>2. Gelişme</strong>, en son <strong>3. Sonuç</strong> kartına dokun!
+          </p>
+          <div class="order-cards" id="act5Cards"></div>
+          <div class="quiz-feedback" id="act5Feedback" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BÖLÜM 6: GÖRSEL HAZIRLANIRKEN NELERE DİKKAT ETMELİYİZ?
+         ========================================================= -->
+    <section class="lesson-section alt-mint" id="dikkat-edilecekler">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-meta">
+            <span class="step-badge">Bölüm 6</span>
+            <span class="kazanim-tag">🎯 BTY.5.2.3.b</span>
+          </div>
+          <h2>6. Görsel Hazırlanırken Nelere Dikkat Etmeliyiz?</h2>
+          <p class="section-intro">
+            Tasarım programını açmadan önce hazırlayacağımız görsellerin hikâyemizi doğru ve anlaşılır biçimde
+            aktarması için şu <strong>temel tasarım kurallarına</strong> mutlaka dikkat etmeliyiz!
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <!-- Kural 1 -->
+          <article class="card rule-card">
+            <div class="rule-head">
+              <div class="rule-badge bg-indigo-soft">🤖</div>
+              <h3 style="margin:0;">1. Karakter Tutarlılığı</h3>
+            </div>
+            <button type="button" class="rule-visual-btn" data-zoom-src="assets/rules/karakter-tutarlilik.jpg" data-zoom-title="1. Karakter Tutarlılığı — Doğru ve Hatalı Örnek">
+              <img src="assets/rules/karakter-tutarlilik.jpg" alt="Karakter tutarlılığı doğru ve hatalı karşılaştırması">
+              <span class="scene-zoom-hint">🔍 Görseli Büyüt (Solda Doğru ✓ • Sağda Hatalı ✗)</span>
+            </button>
+            <p>
+              Aynı karakter, hikâyenin tüm karelerinde <strong>benzer görünmelidir</strong>. Karakterin rengi,
+              kıyafeti veya yüz şekli sahneden sahneye değişirse izleyici onun aynı kahraman olduğunu fark edemez.
+            </p>
+            <ul class="rule-points">
+              <li><strong>Aynı özellikler:</strong> Farklı karelerde yalnızca yüz ifadesini (mutlu, şaşkın, üzgün) ve duruşunu değiştir.</li>
+              <li><strong>Kolay tanıma:</strong> Kahramanına belirgin bir detay ekle (örneğin Robo’nun sarı anteni).</li>
+            </ul>
+            <div class="rule-canva-tip">
+              🎨 <strong>Canva İpucu:</strong> İlk sahnede seçtiğin karakteri kopyalayıp (<code>Ctrl+C</code> / <code>Ctrl+V</code>) diğer sahnelere yapıştırarak tutarlılığı koru.
+            </div>
+          </article>
+
+          <!-- Kural 2 -->
+          <article class="card rule-card">
+            <div class="rule-head">
+              <div class="rule-badge bg-emerald-soft">🌳</div>
+              <h3 style="margin:0;">2. Arka Plan ve Mekân Uyumu</h3>
+            </div>
+            <button type="button" class="rule-visual-btn" data-zoom-src="assets/rules/arka-plan-uyumu.jpg" data-zoom-title="2. Arka Plan ve Mekân Uyumu — Doğru ve Hatalı Örnek">
+              <img src="assets/rules/arka-plan-uyumu.jpg" alt="Arka plan uyumu doğru ve hatalı karşılaştırması">
+              <span class="scene-zoom-hint">🔍 Görseli Büyüt (Solda Doğru ✓ • Sağda Hatalı ✗)</span>
+            </button>
+            <p>
+              Görselin arka planı <strong>olayın geçtiği yere ve zamana uygun olmalıdır</strong>. Okul bahçesinde
+              geçen bir geri dönüşüm hikâyesini uzayda göstermek izleyicinin kafasını karıştırır.
+            </p>
+            <ul class="rule-points">
+              <li><strong>Ortamı anlatan nesneler:</strong> Okul bahçesi için ağaç, bina ve bank; sınıf için tahta ve sıralar ekle.</li>
+              <li><strong>Sade arka plan:</strong> Arka plan çok karmaşık olursa öndeki karakterler kaybolur.</li>
+            </ul>
+            <div class="rule-canva-tip">
+              🎨 <strong>Canva İpucu:</strong> Arka planı ekledikten sonra öndeki karakterin öne çıkması için gerekirse arka plan saydamlığını biraz azaltabilirsin.
+            </div>
+          </article>
+
+          <!-- Kural 3 -->
+          <article class="card rule-card">
+            <div class="rule-head">
+              <div class="rule-badge bg-amber-soft">🎨</div>
+              <h3 style="margin:0;">3. Renkler, Duygu ve Zıtlık (Kontrast)</h3>
+            </div>
+            <button type="button" class="rule-visual-btn" data-zoom-src="assets/rules/renk-duygu.svg" data-zoom-title="3. Renkler, Duygu ve Zıtlık (Kontrast) Örneği">
+              <img src="assets/rules/renk-duygu.svg" alt="Renklerin duygu anlatımı ve kontrast örneği">
+              <span class="scene-zoom-hint">🔍 Görseli Büyüt (Duyguya Uygun Renkler &amp; Zıtlık)</span>
+            </button>
+            <p>
+              Renkler <strong>hikâyenin duygusunu sözlerden önce hissettirir</strong>. Neşeli sahnelerde canlı ve
+              aydınlık renkler, gizemli veya gece sahnelerinde ise koyu tonlar tercih edilir.
+            </p>
+            <ul class="rule-points">
+              <li><strong>3–4 renk kuralı:</strong> Çok fazla renk yerine birbiriyle uyumlu 3–4 ana renk kullan.</li>
+              <li><strong>Kontrast (Zıtlık):</strong> Açık zemin üstüne koyu yazı, koyu zemin üstüne açık yazı yaz.</li>
+            </ul>
+            <div class="rule-canva-tip">
+              🎨 <strong>Canva İpucu:</strong> Sarı zemin üzerine beyaz yazı gibi zor okunan eşleştirmelerden kaçın; metni uzaktan okuyabildiğini kontrol et.
+            </div>
+          </article>
+
+          <!-- Kural 4 -->
+          <article class="card rule-card">
+            <div class="rule-head">
+              <div class="rule-badge bg-coral-soft">💬</div>
+              <h3 style="margin:0;">4. Konuşma Balonları ve Okuma Sırası</h3>
+            </div>
+            <button type="button" class="rule-visual-btn" data-zoom-src="assets/rules/konusma-balonlari.svg" data-zoom-title="4. Konuşma Balonları — Doğru ve Hatalı Kullanım">
+              <img src="assets/rules/konusma-balonlari.svg" alt="Doğru ve hatalı konuşma balonu kullanımı karşılaştırması">
+              <span class="scene-zoom-hint">🔍 Görseli Büyüt (Solda Doğru ✓ • Sağda Hatalı ✗)</span>
+            </button>
+            <p>
+              Çizgi roman hazırlarken karakterlerin sözlerini <strong>uygun konuşma balonlarına</strong> yerleştiririz.
+              Balonun kuyruğu mutlaka konuşan karakteri net biçimde göstermelidir.
+            </p>
+            <ul class="rule-points">
+              <li><strong>Kısa ve öz cümleler:</strong> Her balonda 1–2 kısa cümle kullan; uzun paragraflar balondan taşar.</li>
+              <li><strong>Okuma sırası:</strong> İlk konuşan karakterin balonunu sola veya daha yukarıya yerleştir.</li>
+            </ul>
+            <div class="rule-canva-tip">
+              🎨 <strong>Canva İpucu:</strong> Bileşenler bölümünde <em>"konuşma balonu"</em> aratarak net çerçeveli balonlar seç ve yazıyı balonun tam ortasına hizala.
+            </div>
+          </article>
+
+          <!-- Kural 5 -->
+          <article class="card rule-card">
+            <div class="rule-head">
+              <div class="rule-badge bg-purple-soft">🔤</div>
+              <h3 style="margin:0;">5. Yazı Yerleşimi ve Okunabilirlik</h3>
+            </div>
+            <button type="button" class="rule-visual-btn" data-zoom-src="assets/rules/yazi-yerlesimi.svg" data-zoom-title="5. Yazı Yerleşimi ve Okunabilirlik — Doğru ve Hatalı Örnek">
+              <img src="assets/rules/yazi-yerlesimi.svg" alt="Doğru ve hatalı yazı yerleşimi karşılaştırması">
+              <span class="scene-zoom-hint">🔍 Görseli Büyüt (Solda Doğru ✓ • Sağda Hatalı ✗)</span>
+            </button>
+            <p>
+              Görsel üzerindeki yazılar <strong>kolayca okunabilir olmalı</strong> ve resimlerin önemli bölümlerini
+              (örneğin karakterin yüzünü veya ana nesneyi) asla kapatmamalıdır.
+            </p>
+            <ul class="rule-points">
+              <li><strong>Türkçe destekli sade font:</strong> Çok süslü ve karmaşık yazı tipleri yerine düz, net yazı tipleri seç.</li>
+              <li><strong>Boşluk (nefes alanı):</strong> Her yeri doldurma; başlığı gökyüzü gibi sakin alanlara yerleştir.</li>
+            </ul>
+            <div class="rule-canva-tip">
+              🎨 <strong>Canva İpucu:</strong> Yazı arka planla karışıyorsa yazının arkasına yuvarlak köşeli tek renk bir kutucuk ekleyerek okunurluğu artır.
+            </div>
+          </article>
+
+          <!-- Kural 6 -->
+          <article class="card rule-card">
+            <div class="rule-head">
+              <div class="rule-badge bg-sky-soft">📏</div>
+              <h3 style="margin:0;">6. Boyut, Orantı, Kalite ve Telif Bilinci</h3>
+            </div>
+            <button type="button" class="rule-visual-btn" data-zoom-src="assets/rules/goruntu-kalitesi.jpg" data-zoom-title="6. Boyut, Orantı ve Görüntü Kalitesi — Doğru ve Hatalı Örnek">
+              <img src="assets/rules/goruntu-kalitesi.jpg" alt="Görüntü kalitesi ve oran doğru ve hatalı karşılaştırması">
+              <span class="scene-zoom-hint">🔍 Görseli Büyüt (Solda Doğru ✓ • Sağda Hatalı ✗)</span>
+            </button>
+            <p>
+              Çizimlerimizin ve eklediğimiz görsellerin <strong>boyutu, oranı ve görüntü kalitesi</strong> yeterli
+              olmalıdır. Bulanık, piksel piksel görünen veya basık/uzamış görseller tasarımı zayıflatır.
+            </p>
+            <ul class="rule-points">
+              <li><strong>Köşeden büyüt/küçült:</strong> Görselleri yanlardan çekip ezme; her zaman köşe noktalarından boyutlandır.</li>
+              <li><strong>Telif bilinci:</strong> İnternetten filigranlı/izinsiz resim alma; kendi çizimini veya izinli görselleri kullan.</li>
+            </ul>
+            <div class="rule-canva-tip">
+              🎨 <strong>Canva İpucu:</strong> Tasarımın bittiğinde <em>Paylaş → İndir → PNG</em> seçeneğiyle en net görüntü kalitesinde kaydet.
+            </div>
+          </article>
+        </div>
+
+        <!-- BÖLÜM 6 SÖZ HAKKI ETKİNLİĞİ -->
+        <div class="activity-box" id="act6Box">
+          <div class="activity-top">
+            <span class="activity-badge">✋ Söz Hakkı Etkinliği • Bölüm 6</span>
+            <span class="progress-pill" id="act6Progress">Durum 1 / 4</span>
+          </div>
+          <h3 class="activity-title">🔍 Tasarım Dedektifi: Hatayı Bul!</h3>
+          <p class="activity-sub">Aşağıdaki örnekte hangi tasarım kuralı ihmal edilmiş? Söz alan öğrenci doğru kurala dokunsun:</p>
+          <div class="quiz-prompt" id="act6Prompt">Yükleniyor...</div>
+          <div class="quiz-options" id="act6Options">
+            <button type="button" class="quiz-opt" data-answer="Karakter Tutarlılığı">🤖 Karakter Tutarlılığı</button>
+            <button type="button" class="quiz-opt" data-answer="Renk ve Kontrast">🎨 Renk ve Kontrast</button>
+            <button type="button" class="quiz-opt" data-answer="Konuşma Balonu ve Yazı">💬 Konuşma Balonu ve Yazı</button>
+            <button type="button" class="quiz-opt" data-answer="Boyut ve Kalite">📏 Boyut ve Kalite</button>
+          </div>
+          <div class="quiz-feedback" id="act6Feedback" aria-live="polite"></div>
+          <div style="margin-top: 14px;">
+            <button type="button" class="btn btn-primary btn-sm" id="act6NextBtn" hidden>Sonraki Öğrenci İçin Durum ➡️</button>
+            <button type="button" class="btn btn-soft btn-sm" id="act6RestartBtn" hidden>🔄 Yeniden Başlat</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BÖLÜM 7: GÖRSEL TASARIM İÇİN HANGİ PROGRAMLARI KULLANABİLİRİZ?
+         ========================================================= -->
+    <section class="lesson-section" id="programlar">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-meta">
+            <span class="step-badge">Bölüm 7</span>
+            <span class="kazanim-tag">🎯 BTY.5.2.3.a</span>
+          </div>
+          <h2>7. Görsel Tasarım İçin Hangi Programları Kullanabiliriz?</h2>
+          <p class="section-intro">
+            Hikâyemizi dijital ortama aktarmak için çeşitli görsel işleme ve tasarım programlarından
+            yararlanabiliriz. İhtiyacına göre filtreleyerek programları incele:
+          </p>
+        </div>
+
+        <div class="filter-bar" id="toolFilterBar">
+          <button type="button" class="filter-btn active" data-filter="all">🌟 Tümü (4 Program)</button>
+          <button type="button" class="filter-btn" data-filter="draw">🖌️ Çizim Programları</button>
+          <button type="button" class="filter-btn" data-filter="poster">📢 Afiş &amp; Hikâye Tasarımı</button>
+          <button type="button" class="filter-btn" data-filter="edit">⚙️ Ayrıntılı Düzenleme</button>
+        </div>
+
+        <div class="grid-2" id="toolsGrid">
+          <article class="card card-interactive tool-card" data-category="draw">
+            <div class="tool-top">
+              <div class="tool-logo bg-emerald-soft">🐧</div>
+              <span class="level-pill">Çok Kolay • Bilgisayar / Tablet</span>
+            </div>
+            <h3>Tux Paint</h3>
+            <p>
+              <strong>Renkli çizimler ve eğlenceli resimler</strong> hazırlamak için kullanılabilir.
+              Çocuklara özel fırçaları, damgaları ve sihirli efektleriyle hikâye kareleri çizmek çok keyiflidir.
+            </p>
+            <div class="tool-tags">
+              <span class="tool-tag">Renkli Çizim</span>
+              <span class="tool-tag">Eğlenceli Resimler</span>
+              <span class="tool-tag">Ücretsiz</span>
+            </div>
+          </article>
+
+          <article class="card card-interactive tool-card" data-category="draw">
+            <div class="tool-top">
+              <div class="tool-logo bg-amber-soft">🖌️</div>
+              <span class="level-pill">Kolay • Bilgisayar (Windows)</span>
+            </div>
+            <h3>MS Paint</h3>
+            <p>
+              <strong>Basit çizimler yapmak, şekiller oluşturmak ve görselleri düzenlemek</strong> için
+              kullanılabilir. Üç karelik resimli bir hikâyeyi hızlıca hazırlamak için pratik bir araçtır.
+            </p>
+            <div class="tool-tags">
+              <span class="tool-tag">Basit Çizim</span>
+              <span class="tool-tag">Şekiller</span>
+              <span class="tool-tag">Hızlı Düzenleme</span>
+            </div>
+          </article>
+
+          <article class="card card-interactive tool-card" data-category="poster" style="border-color: var(--primary-border); background: var(--primary-soft);">
+            <div class="tool-top">
+              <div class="tool-logo bg-sky-soft">🎨</div>
+              <span class="level-pill">Atölye Aracımız • Web / Tablet</span>
+            </div>
+            <h3>Canva</h3>
+            <p>
+              <strong>Afiş, poster, resimli hikâye ve çeşitli görsel tasarımlar</strong> oluşturmak için
+              kullanılabilir. Fazla yazı, şekil ve görseli bir arada düzenli biçimde kullanmanı kolaylaştırır.
+            </p>
+            <div class="tool-tags">
+              <span class="tool-tag">Afiş &amp; Poster</span>
+              <span class="tool-tag">Resimli Hikâye</span>
+              <span class="tool-tag">Konuşma Balonları</span>
+            </div>
+          </article>
+
+          <article class="card card-interactive tool-card" data-category="edit">
+            <div class="tool-top">
+              <div class="tool-logo bg-purple-soft">🦊</div>
+              <span class="level-pill">İleri • Bilgisayar</span>
+            </div>
+            <h3>GIMP</h3>
+            <p>
+              <strong>Görseller üzerinde daha ayrıntılı düzenlemeler</strong> yapmak için kullanılabilir.
+              Katmanlarla çalışmak, arka planları düzenlemek ve renk ayarları yapmak isteyenler için güçlüdür.
+            </p>
+            <div class="tool-tags">
+              <span class="tool-tag">Ayrıntılı Düzenleme</span>
+              <span class="tool-tag">Katmanlar</span>
+              <span class="tool-tag">Ücretsiz</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="tip-callout" style="margin-top: 24px;">
+          <span class="icon">🧭</span>
+          <div>
+            <strong>Program Seçerken Nelere Dikkat Etmeliyiz?</strong> Yapacağımız çalışmayı, ihtiyaç duyduğumuz
+            araçları ve kullandığımız cihazı dikkate almalıyız. Örneğin <strong>üç karelik resimli bir hikâye</strong>
+            hazırlamak için basit bir çizim programı yeterli olabilir; daha fazla yazı, şekil ve görseli bir arada
+            kullanmak istediğimizde ise <strong>Canva</strong> gibi tasarım araçlarından yararlanabiliriz.
+          </div>
+        </div>
+
+        <!-- BÖLÜM 7 SÖZ HAKKI ETKİNLİĞİ -->
+        <div class="activity-box" id="act7Box">
+          <div class="activity-top">
+            <span class="activity-badge">✋ Söz Hakkı Etkinliği • Bölüm 7</span>
+            <span class="progress-pill" id="act7Progress">İstek 1 / 4</span>
+          </div>
+          <h3 class="activity-title">🧰 Hangi Programı Önerirsin?</h3>
+          <p class="activity-sub">Arkadaşımızın ihtiyacını okuyalım ve söz alan öğrenci ona en uygun programı seçsin:</p>
+          <div class="quiz-prompt" id="act7Prompt">Yükleniyor...</div>
+          <div class="quiz-options" id="act7Options">
+            <button type="button" class="quiz-opt" data-answer="Tux Paint">🐧 Tux Paint</button>
+            <button type="button" class="quiz-opt" data-answer="MS Paint">🖌️ MS Paint</button>
+            <button type="button" class="quiz-opt" data-answer="Canva">🎨 Canva</button>
+            <button type="button" class="quiz-opt" data-answer="GIMP">🦊 GIMP</button>
+          </div>
+          <div class="quiz-feedback" id="act7Feedback" aria-live="polite"></div>
+          <div style="margin-top: 14px;">
+            <button type="button" class="btn btn-primary btn-sm" id="act7NextBtn" hidden>Sonraki Öğrenci İçin İstek ➡️</button>
+            <button type="button" class="btn btn-soft btn-sm" id="act7RestartBtn" hidden>🔄 Yeniden Başlat</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BÖLÜM 8: HİKAYEYİ GÖRSELE DÖNÜŞTÜRME (CANVA ATÖLYESİNE GEÇİŞ)
+         ========================================================= -->
+    <section class="lesson-section alt-purple" id="gorsele-donusturme">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-meta">
+            <span class="step-badge">Bölüm 8</span>
+            <span class="kazanim-tag">🎯 BTY.5.2.3.a</span>
+          </div>
+          <h2>8. Hikayeyi Görsele Dönüştürme</h2>
+          <p class="section-intro">
+            Hikâyemizi planladık, dikkat edeceğimiz kuralları ve tasarım programlarını öğrendik. Şimdi sıra
+            hikâyemizi <strong>Canva</strong> ile görsele dönüştürmeye geldi! Öncelikle hangi sahneleri
+            hazırlayacağımıza karar vermeliyiz.
+          </p>
+        </div>
+
+        <!-- Robo & Sarman 3 Sahne Seçimi -->
+        <div class="card" style="margin-bottom: 24px;">
+          <h3>Örnek Sahne Belirleme: Robo ve Sarman İçin 3 Sahne</h3>
+          <div class="grid-3" style="margin-top: 14px;">
+            <div style="background:var(--primary-soft); border:1.5px solid var(--primary-border); border-radius:14px; padding:16px;">
+              <strong>1. Sahne (Giriş):</strong>
+              <p style="margin:6px 0 0;">Robo ve Sarman okul bahçesinde oyun oynuyor.</p>
+            </div>
+            <div style="background:var(--coral-soft); border:1.5px solid var(--coral-border); border-radius:14px; padding:16px;">
+              <strong>2. Sahne (Gelişme):</strong>
+              <p style="margin:6px 0 0;">Robo, Sarman’ı bulmak için etrafına bakıyor.</p>
+            </div>
+            <div style="background:var(--accent-soft); border:1.5px solid var(--accent-border); border-radius:14px; padding:16px;">
+              <strong>3. Sahne (Sonuç):</strong>
+              <p style="margin:6px 0 0;">Robo, Sarman’ı ağacın altında buluyor.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Adımlı Süreç -->
+        <div class="pipeline-steps">
+          <div class="pipe-step">
+            <div class="pipe-num">1</div>
+            <h3>Hikâyeni Planla</h3>
+            <p>Konunu, karakterleri, yeri, zamanı, olayı, sorunu ve çözümü netleştir.</p>
+          </div>
+          <div class="pipe-step">
+            <div class="pipe-num">2</div>
+            <h3>Üç Sahneyi Belirle</h3>
+            <p>1. karede girişi, 2. karede gelişmeyi, 3. karede ise sonucu seç.</p>
+          </div>
+          <div class="pipe-step">
+            <div class="pipe-num">3</div>
+            <h3>Canva’da Tasarla</h3>
+            <p>Arka plan, karakterler, renkler ve konuşma balonlarıyla sahnelerini oluştur.</p>
+          </div>
+          <div class="pipe-step">
+            <div class="pipe-num">4</div>
+            <h3>Kaydet ve Paylaş!</h3>
+            <p>Tasarımını PNG/JPG olarak indir, arkadaşlarınla paylaş ve değerlendir.</p>
+          </div>
+        </div>
+
+        <!-- BÖLÜM 8 SÖZ HAKKI ETKİNLİĞİ: CANVA FİKİR TURU -->
+        <div class="activity-box" id="act8Box" style="margin-bottom: 24px;">
+          <div class="activity-top">
+            <span class="activity-badge">✋ Söz Hakkı Etkinliği • Bölüm 8</span>
+            <button type="button" class="btn btn-coral btn-sm" id="act8DrawBtn">🎲 Yeni Öğrenci İçin Konu Çek!</button>
+          </div>
+          <h3 class="activity-title">Canva’ya Geçmeden Önce 1 Dakikalık Fikir Turu</h3>
+          <p class="activity-sub">
+            Butona dokunup bir konu çekelim! Söz alan öğrenci, Canva’da ilk sahneye neler koyacağını sınıfla paylaşsın:
+          </p>
+          <div class="idea-wheel-stage" aria-live="polite">
+            <span class="idea-wheel-topic" id="act8Topic">🌱 Çevre Bilinci</span>
+            <p class="idea-wheel-q" id="act8Question">
+              Bu konuda 1. Giriş karesinde arka plana hangi mekânı koyardın, kahramanın konuşma balonuna ne yazardın?
+            </p>
+          </div>
+        </div>
+
+        <!-- Canva Etkinliğine Geçiş Kartı -->
+        <div class="card" style="background: linear-gradient(135deg, #eef2ff 0%, #ecfdf5 100%); border: 2px solid var(--primary-border); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:20px;">
+          <div style="flex:1; min-width:260px;">
+            <h3 style="margin-bottom:8px;">🎨 Şimdi Sıra Sende: Canva Uygulama Etkinliği!</h3>
+            <p style="margin-bottom:8px;">
+              Seçtiğin konu başlığında (Sosyal Farkındalık, Çevre Bilinci, Dijital Güvenlik, Sağlıklı Yaşam,
+              Tüketim Kültürü, Dijital Bağımlılık ve Siber Zorbalıkla Mücadele veya Kültürel Miras) kendi
+              görsel hikâyeni şimdi <strong>Canva</strong> üzerinde tasarla!
+            </p>
+            <p style="margin:0; font-weight:800; color:var(--primary-dark);">
+              💭 Tasarımın bitince kendine sor: "Bir arkadaşım yalnızca hazırladığım görsellere bakarak hikâyemi anlayabilir mi?"
+            </p>
+          </div>
+          <a href="https://www.canva.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            🚀 Canva’yı Aç
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BÖLÜM 9: HİKAYEMİZİ DEĞERLENDİRELİM RUBRİĞİ
+         ========================================================= -->
+    <section class="lesson-section" id="rubrik">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-meta">
+            <span class="step-badge">Bölüm 9</span>
+            <span class="kazanim-tag">🎯 BTY.5.2.2.ç</span>
+            <span class="kazanim-tag">🎯 BTY.5.2.3.b</span>
+          </div>
+          <h2>9. Hikayemizi Değerlendirelim Rubriği</h2>
+          <p class="section-intro">
+            Görselimizi tamamladığımızda çalışmamız henüz bitmiş sayılmaz! Hazırladığımız hikâyenin ve
+            görsellerin amacına uygun olup olmadığını kontrol etmek, eksiklerini fark edip geliştirmek için
+            çok önemli bir adımdır.
+          </p>
+        </div>
+
+        <!-- İki Aşamalı Değerlendirme Soruları -->
+        <div class="eval-questions-grid">
+          <div class="eval-q-box" style="border-top: 4px solid var(--primary);">
+            <h3>Önce Hikâyemizi Değerlendirelim</h3>
+            <ul>
+              <li>Hikâyemin bir başlangıcı, gelişmesi ve sonucu var mı?</li>
+              <li>Karakterlerin davranışları olaylarla uyumlu mu?</li>
+              <li>Olaylar anlaşılır bir sırayla ilerliyor mu?</li>
+              <li>Hikâyede eksik veya gereksiz bir bölüm var mı?</li>
+              <li>Hikâyemi okuyan biri ne anlatmak istediğimi anlayabilir mi?</li>
+            </ul>
+          </div>
+          <div class="eval-q-box" style="border-top: 4px solid var(--accent);">
+            <h3>Şimdi Görsellerimizi İnceleyelim</h3>
+            <ul>
+              <li>Görsellerim hikâyedeki olayları doğru anlatıyor mu?</li>
+              <li>Karakterler ve arka plan birbiriyle uyumlu mu?</li>
+              <li>Kullandığım renkler ve şekiller uygun mu?</li>
+              <li>Görsellerdeki yazılar kolayca okunabiliyor mu?</li>
+              <li>Çizimlerimin boyutu ve görüntü kalitesi yeterli mi?</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="rubric-container">
+          <div class="rubric-meta-inputs">
+            <div class="form-group">
+              <label for="studentName">Adım Soyadım</label>
+              <input type="text" id="studentName" class="form-control" placeholder="Örn: Zeynep Yılmaz">
+            </div>
+            <div class="form-group">
+              <label for="studentClass">Sınıfım</label>
+              <input type="text" id="studentClass" class="form-control" placeholder="Örn: 5/A">
+            </div>
+            <div class="form-group">
+              <label for="rubricStoryTitle">Görsel Hikâyemin Adı</label>
+              <input type="text" id="rubricStoryTitle" class="form-control" placeholder="Örn: Robo ve Sarman">
+            </div>
+          </div>
+
+          <div class="rubric-table-wrap">
+            <table class="rubric-table" aria-label="Görsel hikâye değerlendirme rubriği">
+              <thead>
+                <tr>
+                  <th style="width: 28%;">Değerlendirme Ölçütü</th>
+                  <th class="col-lvl">🌟 4 Puan<br><small>Süper Tasarımcı</small></th>
+                  <th class="col-lvl">⭐ 3 Puan<br><small>Gelişmiş Tasarımcı</small></th>
+                  <th class="col-lvl">🌱 2 Puan<br><small>Çırak Tasarımcı</small></th>
+                  <th class="col-lvl">🔎 1 Puan<br><small>Başlangıç</small></th>
+                </tr>
+              </thead>
+              <tbody id="rubricBody">
+                <!-- Satır 1 -->
+                <tr data-criterion="problem" data-tip="Hikâyendeki sorunu (gerçek hayat problemini) ve çözümünü daha açık belirle.">
+                  <td class="criterion-cell">
+                    <span class="criterion-code">BTY.5.2.2.a</span>
+                    <strong>1. Sorun ve Çözüm Belirleme</strong>
+                    <span>Gerçek hayat problemi ve çözüm fikri</span>
+                  </td>
+                  <td><button type="button" class="rubric-cell-btn" data-score="4"><span>Gerçek hayat problemi/sorun çok açık belirlenmiş ve anlamlı bir çözümle sonuçlanıyor.</span><span class="pts">4 Puan</span></button></td>
+                  <td><button type="button" class="rubric-cell-btn" data-score="3"><span>Sorun ve çözüm belirlenmiş, hikâyede anlaşılır biçimde yer alıyor.</span><span class="pts">3 Puan</span></button></td>
+                  <td><button type="button" class="rubric-cell-btn" data-score="2"><span>Sorun veya çözüm yeterince açık değil, biraz daha netleştirilmeli.</span><span class="pts">2 Puan</span></button></td>
+                  <td><button type="button" class="rubric-cell-btn" data-score="1"><span>Belirgin bir sorun ve çözüm henüz yer almıyor.</span><span class="pts">1 Puan</span></button></td>
+                </tr>
+
+                <!-- Satır 2 -->
+                <tr data-criterion="elements" data-tip="Karakter, yer, zaman, olay, sorun ve çözüm unsurlarının tamamını eksiksiz kontrol et; karakter davranışlarının olaylarla uyumlu olmasına dikkat et.">
+                  <td class="criterion-cell">
+                    <span class="criterion-code">BTY.5.2.2.b</span>
+                    <strong>2. Hikâyenin Temel Unsurları</strong>
+                    <span>Karakter, yer, zaman, olay, sorun, çözüm</span>
+                  </td>
+                  <td><button type="button" class="rubric-cell-btn" data-score="4"><span>6 temel unsurun tamamı eksiksiz ve karakterlerin davranışları olaylarla tamamen uyumlu.</span><span class="pts">4 Puan</span></button></td>
+                  <td><button type="button" class="rubric-cell-btn" data-score="3"><span>Temel unsurların çoğu belirlenmiş ve karakter davranışları genel olarak uyumlu.</span><span class="pts">3 Puan</span></button></td>
+                  <td><button type="button" class="rubric-cell-btn" data-score="2"><span>Temel unsurlardan bazıları eksik veya karakter davranışları olayla kısmen uyuşuyor.</span><span class="pts">2 Puan</span></button></td>
+                  <td><button type="button" class="rubric-cell-btn" data-score="1"><span>Hikâyenin temel unsurları henüz planlanmamış.</span><span class="pts">1 Puan</span></button></td>
+                </tr>
+
+                <!-- Satır 3 -->
+                <tr data-criterion="structure" data-tip="Giriş-gelişme-sonuç sırasını gözden geçir; eksik veya gereksiz bölümleri düzenleyerek anlaşılırlığı artır.">
+                  <td class="criterion-cell">
+                    <span class="criterion-code">BTY.5.2.2.c &amp; ç</span>
+                    <strong>3. Giriş-Gelişme-Sonuç ve Bütünlük</strong>
+                    <span>Anlaşılır akış, eksik/gereksiz bölüm olmaması</span>
+                  </td>
+                  <td><button type="button" class="rubric-cell-btn" data-score="4"><span>Giriş, gelişme ve sonuç net; olaylar anlaşılır sırayla ilerliyor, eksik veya gereksiz bölüm yok.</span><span class="pts">4 Puan</span></button></td>
+                  <td><button type="button" class="rubric-cell-btn" data-score="3"><span>Bölümler sırayla ilerliyor ve okuyan kişi ne anlatılmak istendiğini anlıyor.</span><span class="pts">3 Puan</span></button></td>
+                  <td><button type="button" class="rubric-cell-btn" data-score="2"><span>Sıralamada bazı kopukluklar veya eksik/gereksiz kısımlar var.</span><span class="pts">2 Puan</span></button></td>
+                  <td><button type="button" class="rubric-cell-btn" data-score="1"><span>Giriş-gelişme-sonuç akışı henüz oluşturulmamış.</span><span class="pts">1 Puan</span></button></td>
+                </tr>
+
+                <!-- Satır 4 -->
+                <tr data-criterion="visual-match" data-tip="Aynı karakterin tüm sahnelerde benzer olmasına ve arka planın olay yerine uymasına dikkat et.">
+                  <td class="criterion-cell">
+                    <span class="criterion-code">BTY.5.2.3.a</span>
+                    <strong>4. Görsel – Hikâye ve Arka Plan Uyumu</strong>
+                    <span>Karakter tutarlılığı ve olay yeri uyumu</span>
+                  </td>
+                  <td><button type="button" class="rubric-cell-btn" data-score="4"><span>Görseller olayları doğru anlatıyor; karakterler tüm sahnelerde tutarlı ve arka planla tam uyumlu.</span><span class="pts">4 Puan</span></button></td>
+                  <td><button type="button" class="rubric-cell-btn" data-score="3"><span>Görseller hikâyeyi genel olarak yansıtıyor; karakter ve arka plan uyumlu.</span><span class="pts">3 Puan</span></button></td>
+                  <td><button type="button" class="rubric-cell-btn" data-score="2"><span>Karakter görünümünde veya arka plan uyumunda bazı farklılıklar var.</span><span class="pts">2 Puan</span></button></td>
+                  <td><button type="button" class="rubric-cell-btn" data-score="1"><span>Görseller henüz hikâyedeki olayları ve ortamı yansıtmıyor.</span><span class="pts">1 Puan</span></button></td>
+                </tr>
+
+                <!-- Satır 5 -->
+                <tr data-criterion="design" data-tip="Hikâyenin duygusuna uygun renkler seç; konuşma balonlarını ve yazıları okunaklı yap, resmin önemli yerlerini kapatma.">
+                  <td class="criterion-cell">
+                    <span class="criterion-code">BTY.5.2.3.b</span>
+                    <strong>5. Renk, Şekil, Balon ve Yazı Okunabilirliği</strong>
+                    <span>Duyguya uygun renk ve net okunabilir yazı</span>
+                  </td>
+                  <td><button type="button" class="rubric-cell-btn" data-score="4"><span>Renkler ve şekiller duyguyu harika yansıtıyor; yazılar ve konuşma balonları çok okunaklı, resmi kapatmıyor.</span><span class="pts">4 Puan</span></button></td>
+                  <td><button type="button" class="rubric-cell-btn" data-score="3"><span>Renkler, şekiller ve yazılar genel olarak uygun ve rahat okunabiliyor.</span><span class="pts">3 Puan</span></button></td>
+                  <td><button type="button" class="rubric-cell-btn" data-score="2"><span>Bazı yazılar zor okunuyor veya çizimin önemli kısımlarını kapatıyor.</span><span class="pts">2 Puan</span></button></td>
+                  <td><button type="button" class="rubric-cell-btn" data-score="1"><span>Renk, şekil, konuşma balonu ve yazılar yeniden düzenlenmeli.</span><span class="pts">1 Puan</span></button></td>
+                </tr>
+
+                <!-- Satır 6 -->
+                <tr data-criterion="quality" data-tip="Çizimlerinin boyutunu ve görüntü kalitesini kontrol et; sadece görsellere bakan bir arkadaşının hikâyeni anlayabileceğinden emin ol.">
+                  <td class="criterion-cell">
+                    <span class="criterion-code">BTY.5.2.3.b</span>
+                    <strong>6. Görüntü Kalitesi ve Görsel Anlatım Gücü</strong>
+                    <span>Boyut, netlik ve tek başına anlaşılabilirlik</span>
+                  </td>
+                  <td><button type="button" class="rubric-cell-btn" data-score="4"><span>Çizimlerin boyutu ve kalitesi çok net; bir arkadaşım yalnızca görsellere bakarak hikâyeyi anlayabilir.</span><span class="pts">4 Puan</span></button></td>
+                  <td><button type="button" class="rubric-cell-btn" data-score="3"><span>Görüntü kalitesi yeterli ve görseller hikâyeyi büyük ölçüde anlatıyor.</span><span class="pts">3 Puan</span></button></td>
+                  <td><button type="button" class="rubric-cell-btn" data-score="2"><span>Bazı görseller küçük/bulanık veya olay sadece görselden tam anlaşılmıyor.</span><span class="pts">2 Puan</span></button></td>
+                  <td><button type="button" class="rubric-cell-btn" data-score="1"><span>Görüntü kalitesi ve görsel anlatım belirgin şekilde geliştirilmeli.</span><span class="pts">1 Puan</span></button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Sonuç ve Geri Bildirim Paneli -->
+          <div class="rubric-result" id="rubricResult">
+            <div class="score-circle">
+              <strong id="rubricScoreValue">0</strong>
+              <span>/ 24 Puan</span>
+            </div>
+            <div class="result-info">
+              <h3 id="rubricRankTitle">Değerlendirmeye Başla! 🌟</h3>
+              <p id="rubricSummaryText" style="margin:0; color:var(--text-muted);">
+                Her ölçüt satırından çalışmana en uygun kutuyu seçtiğinde toplam puanın ve geliştirme önerilerin burada görünecek.
+              </p>
+              <ul class="improvement-list" id="improvementList" hidden></ul>
+            </div>
+            <div class="rubric-actions">
+              <button type="button" class="btn btn-primary btn-sm" id="printRubricBtn">🖨️ Yazdır / PDF Kaydet</button>
+              <button type="button" class="btn btn-outline btn-sm" id="resetRubricBtn">🔄 Sıfırla</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Neler Öğrendik? Özet Kartı -->
+        <div class="recap-card">
+          <h3>🎓 Neler Öğrendik?</h3>
+          <p>
+            Bu dersimizde bir görsel hazırlamadan önce hikâye veya senaryo oluşturmanın önemini öğrendik.
+            Hikâyemizin karakterlerini, yerini, zamanını, olayını, sorununu ve çözümünü belirledik; olayları
+            giriş, gelişme ve sonuç bölümlerine ayırdık.
+          </p>
+          <p>
+            Hikâyemizi dijital görsellere dönüştürmek için nasıl bir plan yapabileceğimizi ve hangi programları
+            seçebileceğimizi keşfettik. Son olarak hazırladığımız hikâyeyi ve görselleri anlaşılabilirlik,
+            bütünlük, kullanışlılık ve tasarım özellikleri bakımından değerlendirmeyi öğrendik.
+          </p>
+          <div class="recap-motto">✨ Hayal gücünle bir fikir oluştur, planınla onu geliştir ve tasarımınla görünür hâle getir!</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Kazanımlar Eşleştirme Modalı -->
+  <div class="modal-backdrop" id="outcomesModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="modalTitle" style="margin:0;">🎯 Kazanımlar ve Ders Bölümü Eşleştirme Tablosu</h3>
+        <button type="button" class="modal-close" id="closeOutcomesModal" aria-label="Pencereyi kapat">×</button>
+      </div>
+      <p style="color:var(--text-muted); margin-bottom:16px;">
+        Bu web sitesi 5. sınıf Bilişim Teknolojileri ve Yazılım dersi kazanımlarının her bir alt adımını
+        etkileşimli etkinliklerle destekleyecek şekilde hazırlanmıştır:
+      </p>
+      <table class="scenario-table">
+        <thead>
+          <tr>
+            <th style="width:24%;">Kazanım Kodu</th>
+            <th style="width:46%;">Kazanım / Alt Öğrenme Çıktısı</th>
+            <th style="width:30%;">İlgili Bölümler</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>BTY.5.2.2.a</strong></td>
+            <td>Görsel tasarlanacak gerçek hayat problemini belirler.</td>
+            <td>Bölüm 1, Bölüm 3, Bölüm 5</td>
+          </tr>
+          <tr>
+            <td><strong>BTY.5.2.2.b</strong></td>
+            <td>Görsel hazırlama sürecinde kullanılacak hikâye/senaryo unsurlarını belirler.</td>
+            <td>Bölüm 2, Bölüm 4 (Mini Oyun)</td>
+          </tr>
+          <tr>
+            <td><strong>BTY.5.2.2.c</strong></td>
+            <td>Belirlenen unsurları kapsayan hikâye/senaryo oluşturur.</td>
+            <td>Bölüm 3, Bölüm 5</td>
+          </tr>
+          <tr>
+            <td><strong>BTY.5.2.2.ç</strong></td>
+            <td>Hikâyeyi/senaryoyu bütünlük/kullanışlılık açısından değerlendirir.</td>
+            <td>Bölüm 5, Bölüm 9 (Rubrik)</td>
+          </tr>
+          <tr>
+            <td><strong>BTY.5.2.3.a</strong></td>
+            <td>Tasarlanan hikâye/senaryo unsurlarına uygun bir görsel oluşturur.</td>
+            <td>Bölüm 7 (Canva), Bölüm 8</td>
+          </tr>
+          <tr>
+            <td><strong>BTY.5.2.3.b</strong></td>
+            <td>Oluşturulan görseli belirlenen ölçütler açısından değerlendirir.</td>
+            <td>Bölüm 6, Bölüm 9 (Rubrik)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Görsel Büyütme Penceresi (Akıllı Tahta İçin) -->
+  <div class="modal-backdrop" id="imageLightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="modal-dialog lightbox-dialog">
+      <div class="modal-header">
+        <h3 id="lightboxTitle" style="margin:0;">Örnek 3 Karelik Görsel Hikâye</h3>
+        <button type="button" class="modal-close" id="closeLightbox" aria-label="Pencereyi kapat">×</button>
+      </div>
+      <img id="lightboxImg" class="lightbox-img" src="" alt="Seçilen konunun 3 karelik görsel hikâyesi">
+    </div>
+  </div>
+
+  <!-- Alt Bilgi -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <h3>🎨 Görsel Hikâye Tasarlama — 5. Sınıf BTY</h3>
+          <p>BTY.5.2.2 Görsel için kurgu oluşturabilme • BTY.5.2.3 Görsel dosyası geliştirebilme</p>
+        </div>
+        <a href="#ust" class="btn btn-soft btn-sm">⬆️ Yukarı Dön</a>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Yukarı çık">⬆️</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
